@@ -1,5 +1,4 @@
 <?php
-// Raphaël BODIN-LEHMANN
 // Page d'accueil
 $titrePage = 'Accueil';
 require __DIR__ . '/header.php';

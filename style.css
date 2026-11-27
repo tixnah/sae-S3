@@ -233,20 +233,53 @@ section h2 {
 /* Footer */
 
 footer {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 16px 30px;
-    border-top: 1px solid var(--bordure);
+    margin-top: 48px;
+    padding: 32px 30px 16px;
+    border-top: 5px solid var(--accent);
     background: var(--surface);
 }
 
 footer p {
-    margin: 5px;
+    margin: 4px 0;
+}
+
+.footer-haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.footer-logo {
+    font-family: var(--police-titres);
+    font-size: 1.5rem;
+    text-decoration: none;
 }
 
 .footer-equipe {
     text-align: right;
+}
+
+.footer-liens {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    margin-top: 24px;
+    font-size: 0.9rem;
+}
+
+.footer-liens a:hover {
+    text-decoration-color: var(--accent);
+    text-decoration-thickness: 3px;
+}
+
+.footer-copyright {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid var(--bordure);
+    text-align: center;
+    font-size: 0.9rem;
 }
 
 
@@ -285,9 +318,11 @@ footer p {
         grid-template-columns: 1fr;
     }
     footer {
+        padding: 24px 16px 16px;
+    }
+    .footer-haut {
         align-items: flex-start;
         flex-direction: column;
-        padding: 16px;
     }
     .footer-equipe {
         text-align: left;

@@ -1,7 +1,5 @@
-<!-- Cristina BURLA - header -->
-
 <?php
-// Utilise le titre de la page ou « Accueil » par défaut 
+// Header pour toutes les pages du site
 $titrePage = isset($titrePage) ? htmlspecialchars($titrePage, ENT_QUOTES, 'UTF-8') : 'Accueil';
 $dossierProjet = '/sae_s3';
 
@@ -17,19 +15,19 @@ $dossierProjet = '/sae_s3';
 
 <body>
     <header>
-        <h1 class="nom"><a href="<?= $dossierProjet ?>/index.php">MEMEVOTE</a></h1>
+        <h1 class="nom"><a href="<?= $dossierProjet ?>/app/index.php">MEMEVOTE</a></h1>
 
         <!-- Navigation principale avec les liens vers l’accueil et la page de contact -->
         <nav aria-label="Navigation principale">
             <ul>
-                <li><a href="<?= $dossierProjet ?>/index.php">Accueil</a></li>
-                <li><a href="<?= $dossierProjet ?>/contact.php">Contact</a></li>
+                <li><a href="<?= $dossierProjet ?>/app/index.php">Accueil</a></li>
+                <li><a href="<?= $dossierProjet ?>/app/contact.php">Contact</a></li>
             </ul>
         </nav>
 
         <div class="header-actions">
-            <a href="<?= $dossierProjet ?>/candidat.php">Se présenter</a>
-            <a href="<?= $dossierProjet ?>/connexion.php">Se connecter</a>
+            <a href="<?= $dossierProjet ?>/app/candidat.php">Se présenter</a>
+            <a href="<?= $dossierProjet ?>/app/connexion.php">Se connecter</a>
         </div>
     </header>
 

@@ -1,8 +1,0 @@
-// Utilisateur
-
-// Candidat
-
-// Election
-
-// Vote
-
