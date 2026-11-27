@@ -1,27 +1,19 @@
--- Utilisateur
+CREATE DATABASE IF NOT EXISTS `memevote`
+  DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE `memevote`;
 
--- Candidat
 
--- Election
+-- Membres. Le role donne le niveau de connexion :
+--   electeur = vote, candidat = propose un meme (ne vote pas), admin = gere
+CREATE TABLE `user` (
+  `idMembre` INT          NOT NULL AUTO_INCREMENT,
+  `login`    VARCHAR(50)  NOT NULL,
+  `password` VARCHAR(255) NOT NULL,            -- hash de password_hash()
+  `email`    VARCHAR(100) NOT NULL,
+  `contact`  VARCHAR(20)  DEFAULT NULL,        -- facultatif
+  `role`     ENUM('electeur','candidat','admin') NOT NULL DEFAULT 'electeur',
+  PRIMARY KEY (`idMembre`),
+  UNIQUE KEY `uq_user_login` (`login`),
+  UNIQUE KEY `uq_user_email` (`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Vote
-
--- Base de données : `emargement`
---
-
--- --------------------------------------------------------
-
---
--- Structure de la table `user`
---
-
-DROP TABLE IF EXISTS `user`;
-CREATE TABLE IF NOT EXISTS `user` (
-  `login` varchar(50) NOT NULL,
-  `password` varchar(50) NOT NULL,
-  `email` varchar(50) NOT NULL,
-  `contact` int NOT NULL,
-  `admin` int NOT NULL,
-  `aVote` tinyint(1) NOT NULL
-) ENGINE=MyISAM DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
-COMMIT;

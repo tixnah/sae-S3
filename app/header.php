@@ -26,7 +26,6 @@ $dossierProjet = '/sae_s3';
         </nav>
 
         <div class="header-actions">
-            <a href="<?= $dossierProjet ?>/app/candidat.php">Se présenter</a>
             <a href="<?= $dossierProjet ?>/app/connexion.php">Se connecter</a>
         </div>
     </header>

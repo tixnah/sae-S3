@@ -10,3 +10,10 @@ require __DIR__ . '/header.php';
 </section>
 
 <?php require __DIR__ . '/footer.php'; ?>
+
+<!--
+// Connexion 
+// lien vers mot de passe oublié ?
+
+// lien vers page d'inscription si pas de compte
+-->
