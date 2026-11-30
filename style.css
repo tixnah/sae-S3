@@ -187,7 +187,8 @@ section h2 {
 }
 
 #contact form,
-#connexion form {
+#connexion form,
+#inscription form {
     max-width: 500px;
 }
 
@@ -196,7 +197,8 @@ section h2 {
 }
 
 #contact label,
-#connexion label {
+#connexion label,
+#inscription label[for] {
     display: inline-block;
     margin-bottom: 5px;
     font-weight: 700;
@@ -204,7 +206,10 @@ section h2 {
 
 #contact input,
 #contact textarea,
-#connexion input {
+#connexion input,
+#inscription input[type="text"],
+#inscription input[type="email"],
+#inscription input[type="password"] {
     width: 100%;
     padding: 10px;
     border: 1px solid var(--bordure);

@@ -46,6 +46,11 @@ require __DIR__ . '/header.php';
 <section id="connexion">
     <h2>Connexion</h2>
 
+    <!-- Message affiché quand on arrive depuis la page d'inscription -->
+    <?php if (isset($_GET['inscrit'])): ?>
+        <p>Ton compte a bien été créé, tu peux te connecter.</p>
+    <?php endif; ?>
+
     <?php if ($loginError): ?>
         <p role="alert">Identifiant ou mot de passe incorrect.</p>
     <?php endif; ?>
@@ -62,7 +67,9 @@ require __DIR__ . '/header.php';
         <button type="submit">Se connecter</button>
     </form>
 
-    <!-- À faire : lien "mot de passe oublié ?" et lien vers l'inscription -->
+    <p>Pas de compte ? <a href="inscription.php">Crées-en un</a></p>
+
+    <!-- À faire : lien "mot de passe oublié ?" -->
 </section>
 
 <?php require __DIR__ . '/footer.php'; ?>
