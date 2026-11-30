@@ -20,6 +20,10 @@
 }
 
 body {
+    /* Colonne sur toute la hauteur de l'écran : le footer reste en bas même si la page est courte */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
     margin: 0;
     background: var(--fond);
     color: var(--texte);
@@ -113,6 +117,8 @@ button {
 /* Contenu et cartes */
 
 main {
+    /* Prend tout l'espace libre pour pousser le footer en bas */
+    flex: 1;
     width: min(1100px, calc(100% - 32px));
     margin: 32px auto;
 }
