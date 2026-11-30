@@ -17,3 +17,15 @@ CREATE TABLE `user` (
   UNIQUE KEY `uq_user_email` (`email`)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
+INSERT INTO `user` (`idMembre`, 
+                    `login`, 
+                    `password`, 
+                    `email`, 
+                    `contact`, 
+                    `role`) 
+    VALUES (NULL, 
+          'tixnah', 
+          '$2y$12$KFnCDhITP7zQxYIGA6DxXesFWBG.caFJTJBt4fVoWx8dEqVX5/gGq', -- mdp : tixnahTest
+          'tixnah@email.com', 
+          '0', 
+          'admin'); 

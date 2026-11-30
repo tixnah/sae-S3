@@ -1,5 +1,11 @@
 <?php
 // Header pour toutes les pages du site
+
+// Démarre la session si ce n'est pas déjà fait (nécessaire pour savoir qui est connecté)
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
+
 $titrePage = isset($titrePage) ? htmlspecialchars($titrePage, ENT_QUOTES, 'UTF-8') : 'Accueil';
 $dossierProjet = '/sae_s3';
 
@@ -25,8 +31,13 @@ $dossierProjet = '/sae_s3';
             </ul>
         </nav>
 
+        <!-- Bouton différent selon que l'utilisateur est connecté ou non -->
         <div class="header-actions">
-            <a href="<?= $dossierProjet ?>/app/connexion.php">Se connecter</a>
+            <?php if (isset($_SESSION['user'])): ?>
+                <a href="<?= $dossierProjet ?>/app/connexion.php?disconnect=1">Se déconnecter</a>
+            <?php else: ?>
+                <a href="<?= $dossierProjet ?>/app/connexion.php">Se connecter</a>
+            <?php endif; ?>
         </div>
     </header>
 

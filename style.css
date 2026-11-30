@@ -180,7 +180,8 @@ section h2 {
     gap: 30px;
 }
 
-#contact form {
+#contact form,
+#connexion form {
     max-width: 500px;
 }
 
@@ -188,14 +189,16 @@ section h2 {
     margin-bottom: 16px;
 }
 
-#contact label {
+#contact label,
+#connexion label {
     display: inline-block;
     margin-bottom: 5px;
     font-weight: 700;
 }
 
 #contact input,
-#contact textarea {
+#contact textarea,
+#connexion input {
     width: 100%;
     padding: 10px;
     border: 1px solid var(--bordure);
